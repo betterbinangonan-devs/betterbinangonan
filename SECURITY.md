@@ -10,15 +10,13 @@ This project is currently actively maintained. Security fixes are applied to the
 
 ## Reporting a Vulnerability
 
-We take the security of our software seriously. If you believe you have found a security vulnerability in **Better Las Piñas**, please report it to us as described below.
+We take the security of our software seriously. If you believe you have found a security vulnerability in **Better Binangonan**, please report it to us as described below.
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+**Please do not report security vulnerabilities through public GitHub issues or Facebook comments.**
 
 ### How to Report
 
-If you believe you have found a security vulnerability, please report it to us by emailing **volunteer@betterlaspinas.org**.
-
-You should receive a response within 48 hours. If for some reason you do not, please follow up via email to ensure we received your original message.
+Until we have a dedicated security email address, send a private message to the [Better Binangonan Facebook page](https://facebook.com/BetterBinangonan.org) asking how to submit a security report. Do not include vulnerability details, credentials, or personal data in your Facebook message. Wait for us to arrange a private way to share the report.
 
 ### What to Include
 
